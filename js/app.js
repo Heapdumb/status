@@ -5,6 +5,7 @@ const FALLBACK = [
     {id: 'heapdumb', title: 'Homepage', titleEn: 'Homepage', link: 'https://heapdumb.de/'},
     {id: 'docs', title: 'Doku', titleEn: 'Docs', link: 'https://docs.heapdumb.de/'},
     {id: 'motd', title: 'MOTD-Designer', titleEn: 'MOTD designer', link: 'https://motd.heapdumb.de/'},
+    {id: 'blog', title: 'Blog', titleEn: 'Blog', link: 'https://blog.heapdumb.de/'},
     {id: 'tools', title: 'Tools', titleEn: 'Tools', link: 'https://tools.heapdumb.de/'},
     {id: 'dev', title: 'Dev', titleEn: 'Dev', link: 'https://dev.heapdumb.de/'},
     {id: 'bot', title: 'Discord-Bot', titleEn: 'Discord bot', link: '', state: 'unknown'},
